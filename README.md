@@ -20,11 +20,12 @@ I am a software engineer based in Sri Lanka specializing in **enterprise backend
 - **Work Style:** Clear communication, structured delivery, and production-ready documentation.
 - **Availability:** Open for freelance web development, deployment, and backend consulting projects.
 
-## What I Can Build For You
+## What I Can Build 
 * **Backend & API Development:** Java, Spring Boot, Apache Kafka, Laravel (PHP), Python (FastAPI)
 * **Frontend & Web Apps:** React, Next.js, TypeScript, Tailwind CSS
 * **Databases & Caching:** MySQL, Redis, Supabase
 * **DevOps, Cloud & Security:** Docker, Kubernetes, GitHub Actions (CI/CD), AWS (EC2, S3, VPC, ElastiCache), NGINX, Vercel, cPanel/FTPS, Application Security
+* **Ai augmented Development:** Claude, ChatGpt, Gemini, Perplexity, Deepseek 
 
 ## GitHub Activity
 <div align="center">
